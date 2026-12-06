@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>函館・青森・仙台 5天4夜</title>
+<style>
+:root{--bg:#0f1b2d;--pn:#182840;--tx:#eaf0f7;--mu:#9fb3c8;--ph:#f4f6fa;--cd:#fff;--ct:#19233a;--cm:#5a6478;--bd:#dee4ee;--c:#f4a261;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f1f4f9;--pn:#fff;--tx:#14213a;--mu:#5d6b82}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px;display:grid;grid-template-columns:1fr 400px;gap:32px;align-items:start}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.tabs button{border:0;border-radius:20px;padding:8px 16px;font:600 15px inherit;font-family:inherit;background:var(--pn);color:var(--mu);cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--c);color:#fff}
+.tag{display:inline-block;background:var(--c);color:#fff;border-radius:20px;padding:3px 16px;font-weight:700;font-size:14px}
+h1{font-size:clamp(30px,5vw,48px);margin:10px 0 2px}
+.sub{color:var(--mu);margin:0 0 18px;font-size:18px}
+.tl{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px}
+.tl li{display:flex;gap:12px;align-items:center;background:var(--pn);border-radius:12px;padding:10px 12px;cursor:default}
+.tl li.lk{cursor:pointer}.tl li.lk:hover{outline:2px solid var(--c)}
+.tl b{min-width:64px;text-align:center;color:var(--c);font-size:14px}
+.tl span{flex:1;font-size:17px}.tl i{color:var(--c);font-style:normal;font-size:13px}
+.bx{background:var(--pn);border-radius:14px;padding:12px 14px;margin-bottom:8px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bx b{color:var(--c)}.bx a,.rt{color:var(--c);font-weight:700;text-decoration:none;border:1.5px solid var(--c);border-radius:16px;padding:3px 12px;font-size:14px;margin-left:auto}
+.rt{display:inline-block;margin:6px 0 0}
+.phone{position:sticky;top:16px;width:400px;height:820px;border-radius:54px;background:#080c14;border:3px solid #46556e;padding:12px}
+.scr{height:100%;border-radius:44px;overflow:hidden;background:var(--ph);color:var(--ct);display:flex;flex-direction:column;position:relative}
+.sb{background:#fff;display:flex;justify-content:space-between;padding:12px 26px 6px;font-weight:700;font-size:14px;color:#111}
+.sb u{width:90px;height:22px;border-radius:12px;background:#0a0a0a}
+.url{background:#ecf0f6;padding:6px 14px}.url div{background:#fff;border-radius:16px;padding:4px 12px;font-size:13px;color:var(--cm)}
+.body{flex:1;overflow-y:auto;scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
+.hero{background:var(--c);color:#fff;padding:18px 18px 16px}.hero h2{margin:0;font-size:24px}.hero p{margin:4px 0 0;font-size:13px;opacity:.9}
+.cd{background:var(--cd);border:1px solid var(--bd);border-radius:16px;margin:12px;overflow:hidden;transition:box-shadow .2s}
+.cd.fl{box-shadow:0 0 0 3px var(--c)}
+.th{background:linear-gradient(135deg,var(--c),#0003 140%);color:#fff;padding:18px 14px 10px;font-weight:700;font-size:15px}
+.cb{padding:10px 14px 14px}.cb h3{margin:0;font-size:19px}.cb p{margin:4px 0 10px;font-size:14px;color:var(--cm)}
+.tip{display:none;background:#fff6ec;border-left:4px solid var(--c);padding:8px 10px;font-size:13px;margin-bottom:10px;border-radius:6px;color:#4a3a28}
+.cd.op .tip{display:block}
+.btn{display:inline-block;border-radius:16px;padding:6px 16px;font:700 14px inherit;font-family:inherit;text-decoration:none;cursor:pointer;margin-right:8px}
+.b1{background:var(--c);color:#fff;border:1.5px solid var(--c)}.b2{background:none;color:var(--c);border:1.5px solid var(--c)}
+.nav{display:flex;background:#fff;border-top:1px solid var(--bd);padding:6px 4px 10px}
+.nav button{flex:1;border:0;background:none;font:600 12px inherit;font-family:inherit;color:var(--cm);padding:6px 0;cursor:pointer}
+.nav button.on{color:var(--c)}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.phone{position:relative;top:0;margin:0 auto;width:min(400px,100%);height:760px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<main>
+<nav class="tabs" id="tabs"></nav>
+<span class="tag" id="tag"></span>
+<h1 id="ti"></h1><p class="sub" id="su"></p>
+<ul class="tl" id="tl"></ul>
+<div id="bx"></div>
+<a class="rt" id="rt" target="_blank" rel="noopener">開啟當日完整路線（Google 地圖）</a>
+</main>
+<div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><u></u><span>5G</span></div>
+<div class="url"><div id="url"></div></div>
+<div class="body" id="body"></div>
+<div class="nav" id="nav"></div>
+</div></div>
+</div>
+<script>
+const M=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const R=a=>"https://www.google.com/maps/dir/?api=1&travelmode=transit&origin="+encodeURIComponent(a[0])+"&destination="+encodeURIComponent(a[a.length-1])+(a.length>2?"&waypoints="+a.slice(1,-1).map(encodeURIComponent).join("%7C"):"");
+const D=[
+{n:"總覽",tag:"OVERVIEW",ti:"北國三城 5天4夜",su:"台北 → 函館 → 青森 → 仙台 → 台北．全程不自駕",c:"#f4a261",
+ tl:[["D1","函館：夜景＋紅磚倉庫",-1,1],["D2","函館→青森：朝市＋新幹線",-1,2],["D3","青森→仙台：魚菜市場＋牛舌",-1,3],["D4","松島一日遊（日本三景）",-1,4],["D5","仙台機場返台",-1,5]],
+ bx:[["交通","新幹線＋JR＋機場巴士＋市電，免租車"],["提醒","台北直飛函館班次少，先確認；或經新千歲／羽田轉機"]],
+ r:["函館駅","青森駅","仙台駅"],pg:"住宿總覽",
+ sp:[["La Vista 函館灣","D1 函館","灣區景觀、早餐海鮮丼自助、有大浴場","早餐的海鮮丼自助是招牌，建議早起享用。","La Vista Hakodate Bay"],
+  ["JAL City 青森","D2 青森","離青森站步行約5分，隔天逛市場方便","明早走路就能到魚菜市場周邊。","Hotel JAL City Aomori"],
+  ["Metropolitan 仙台","D3–D4 仙台","與仙台站直結，往松島與機場最順","連住2晚，行李可放心不必搬動。","Hotel Metropolitan Sendai"]]},
+{n:"D1",tag:"DAY 1",ti:"台北 → 函館",su:"抵達函館．百萬夜景",c:"#f4a261",
+ tl:[["午後","抵達函館機場（先確認班次）",-1],["+30分","機場巴士約20分到湯之川／市區",-1],["傍晚","金森紅磚倉庫．八幡坂散步",1],["日落前","函館山纜車看夜景",0],["晚餐","鹽味拉麵／幸運小丑漢堡",3]],
+ bx:[["交通","機場巴士＋市電（可買一日券）"],["住宿","La Vista 函館灣｜灣區、含海鮮早餐","La Vista Hakodate Bay"]],
+ r:["函館空港","Kanemori Red Brick Warehouse Hakodate","Mt. Hakodate Ropeway"],pg:"DAY1 函館",
+ sp:[["函館山夜景","函館山","纜車上山約3分，日落前30分到最好","秋冬風大又冷，帶外套；夜景以黃昏轉藍時最美。","Mt. Hakodate Ropeway"],
+  ["金森紅磚倉庫","金森赤レンガ倉庫","港邊倉庫改建商場，伴手禮一次買齊","可買函館限定點心與玻璃工藝。","Kanemori Red Brick Warehouse Hakodate"],
+  ["八幡坂","八幡坂","直通海面的斜坡，函館最經典街景","站在坡頂往海拍照，渡輪「摩周丸」入鏡。","Hachimanzaka Hakodate"],
+  ["幸運小丑漢堡","ラッキーピエロ","函館限定在地漢堡連鎖，必吃","招牌是中華雞肉漢堡，主題裝潢很有趣。","Lucky Pierrot Bay Area Hakodate"]]},
+{n:"D2",tag:"DAY 2",ti:"函館 → 青森",su:"朝市海鮮．新幹線過海",c:"#e76f51",
+ tl:[["07:00","函館朝市海鮮丼早餐",0],["上午","五稜郭塔＋五稜郭公園",1],["午後","函館Liner＋北海道新幹線約2小時",-1],["抵達","新青森→JR 5分到青森站",-1],["傍晚","睡魔之家 Warasse／ASPAM",2],["晚餐","扇貝燒烤／味噌咖哩牛奶拉麵",-1]],
+ bx:[["交通","函館→新函館北斗(Liner)→新青森(新幹線)"],["住宿","JAL City 青森｜近車站、逛街方便","Hotel JAL City Aomori"]],
+ r:["函館朝市","Goryokaku Tower","Nebuta House Warasse"],pg:"DAY2 函館→青森",
+ sp:[["函館朝市","函館朝市","自選海鮮丼、現烤花枝，早上最熱鬧","「釣花枝」體驗是招牌，建議8點前到。","Hakodate Morning Market"],
+  ["五稜郭塔","五稜郭タワー","登高看星形城郭全貌，櫻／雪景都美","展望台可俯瞰完整的五芒星形城郭。","Goryokaku Tower"],
+  ["睡魔之家 Warasse","ねぶたの家 ワ・ラッセ","展示青森睡魔祭巨型花燈","可近距離欣賞巨型燈籠，部分時段有表演。","Nebuta House Warasse"],
+  ["ASPAM 觀光物產館","アスパム","三角造型地標，可看海灣、買蘋果伴手禮","頂樓展望室看青森灣，蘋果點心很多。","Aomori Prefectural Tourist Center ASPAM"]]},
+{n:"D3",tag:"DAY 3",ti:"青森 → 仙台",su:"魚菜市場．東北新幹線．牛舌",c:"#2a9d8f",
+ tl:[["08:00","青森魚菜中心 自選海鮮丼",0],["上午","青森站周邊／海邊散步",-1],["午後","新青森→仙台 新幹線約2小時",-1],["傍晚","仙台城跡（青葉城）伊達政宗像",2],["晚餐","仙台站牛舌通 牛舌定食",1],["夜","一番町商店街散步",3]],
+ bx:[["交通","青森→新青森→(東北新幹線)→仙台"],["住宿","Metropolitan 仙台｜站直結，連住2晚","Hotel Metropolitan Sendai"]],
+ r:["Aomori Gyosai Center Furukawa Market","仙台駅","Sendai Castle Site Aoba"],pg:"DAY3 青森→仙台",
+ sp:[["青森魚菜中心","青森魚菜センター","買餐券自選食材，做出專屬海鮮丼","のっけ丼：先買餐券換白飯，再逛攤位挑料。","Aomori Gyosai Center Furukawa Market"],
+  ["仙台牛舌通","牛たん通り","仙台站內牛舌名店街，炭烤厚切彈牙","晚餐時段常排隊，建議提早抵達。","Gyutan Dori Sendai Station"],
+  ["仙台城跡（青葉城）","仙台城跡","伊達政宗騎馬像，俯瞰仙台市","可搭 Loople 觀光巴士前往。","Sendai Castle Site Aoba"],
+  ["一番町商店街","一番町","仙台最熱鬧購物拱廊，宵夜也方便","有頂棚，下雨天也能逛。","Sendai Ichibancho Shopping Street"]]},
+{n:"D4",tag:"DAY 4",ti:"仙台 → 松島一日",su:"日本三景．海灣島巡",c:"#457b9d",
+ tl:[["上午","JR仙石線 仙台→松島海岸 約30分",3],["上午","瑞巖寺 古剎與杉林參道",0],["中午","烤牡蠣／笹蒲鉾 炙烤魚板",3],["午後","五大堂＋松島遊覽船島巡",1],["傍晚","返回仙台，站內買伴手禮",-1],["晚餐","毛豆泥麻糬／居酒屋",-1]],
+ bx:[["交通","JR仙石線（刷IC卡）往返松島海岸"],["住宿","續住 Metropolitan 仙台","Hotel Metropolitan Sendai"]],
+ r:["松島海岸駅","Zuiganji Temple Matsushima","Godaido Matsushima"],pg:"DAY4 松島",
+ sp:[["瑞巖寺","瑞巌寺","伊達家菩提寺，國寶本堂與杉林參道","本堂修復後可進入參觀，參道杉木高聳。","Zuiganji Temple Matsushima"],
+  ["五大堂","五大堂","紅色小堂連接海島，象徵松島風景","透橋的木縫能看見海面，走路要小心。","Godaido Matsushima"],
+  ["松島遊覽船","松島島巡り観光船","穿梭大小島嶼間，約50分鐘","上船撒餌，海鷗會飛來搶食。","Matsushima Island Tour Cruise"],
+  ["松島海岸","松島海岸","烤牡蠣、魚板與海邊小吃集中","可試試炙烤笹蒲鉾與烤牡蠣。","Matsushima Kaigan Station"]]},
+{n:"D5",tag:"DAY 5",ti:"仙台 → 台北",su:"站前早餐．機場線返台",c:"#9b5de5",
+ tl:[["早上","仙台站早餐／茶寮 毛豆奶昔",0],["買齊","萩之月、牛舌調理包伴手禮",1],["11:00前","JR仙台機場線約25分到機場",2],["起飛前","建議提早2.5小時到機場",-1],["返程","仙台 → 台北",-1]],
+ bx:[["交通","JR仙台機場線快速約25分，免換乘"],["提醒","核對航班時間，倒推出發時間"]],
+ r:["仙台駅","仙台空港"],pg:"DAY5 返台",
+ sp:[["ずんだ茶寮","ずんだ茶寮","毛豆泥甜點與奶昔，仙台代表風味","毛豆奶昔口感濃稠，早餐也適合。","Zunda Saryo Sendai Station"],
+  ["萩之月","萩の月","蛋糕包卡士達，仙台最有名伴手禮","站內有販售，保存期限短，最後一天買。","Kasho Sanzen Sendai Station Hagi no Tsuki"],
+  ["仙台機場","仙台空港","機場內也能買牛舌與伴手禮","報到後仍有時間補買紀念品。","Sendai Airport"]]},
+{n:"提醒",tag:"TIPS",ti:"交通＆行前提醒",su:"新幹線．機票．IC卡",c:"#f4a261",
+ tl:[["機票","函館直飛班次少，先查；或經新千歲／羽田",-1],["鐵道","三段新幹線單買 vs JR周遊券，出發前比價",0],["IC卡","手機版 Suica，市電／巴士／仙石線都能刷",-1],["行李","新幹線大件行李需預約座位後方置物",-1],["季節","秋冬路面濕滑，鞋子防滑",-1]],
+ bx:[["訂位","新幹線Hayabusa 可線上預約指定席"],["離線","出發前下載 Google 地圖離線區域"]],
+ r:["函館駅","新函館北斗駅","新青森駅","仙台駅"],pg:"交通提醒",
+ sp:[["北海道新幹線","新函館北斗→新青森","約1小時，過青函隧道","海底穿越青函隧道，全程約1小時。","Shin-Hakodate-Hokuto Station"],
+  ["東北新幹線","新青森→仙台","約2小時，Hayabusa 全車指定席","指定席需預約，建議提早訂位。","Shin-Aomori Station"],
+  ["JR仙台機場線","仙台→仙台空港","約25分，班次密集","快速約25分，班次多不用擔心。","Sendai Airport Station"]]}];
+const $=i=>document.getElementById(i);let cur=0;
+function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+function show(i){cur=i;const d=D[i];document.documentElement.style.setProperty("--c",d.c);
+$("tabs").innerHTML=D.map((x,k)=>`<button class="${k==i?"on":""}" data-i="${k}">${x.n}</button>`).join("");
+$("tag").textContent=d.tag;$("ti").textContent=d.ti;$("su").textContent=d.su;
+$("tl").innerHTML=d.tl.map(t=>{const jump=t[3]!==undefined?`data-d="${t[3]}"`:t[2]>=0?`data-s="${t[2]}"`:"";return `<li class="${jump?"lk":""}" ${jump}><b>${t[0]}</b><span>${esc(t[1])}</span>${jump?"<i>"+(t[3]!==undefined?"前往":"看卡片")+" ›</i>":""}</li>`}).join("");
+$("bx").innerHTML=d.bx.map(b=>`<div class="bx"><b>${b[0]}</b><span>${esc(b[1])}</span>${b[2]?`<a href="${M(b[2])}" target="_blank" rel="noopener">地圖</a>`:""}</div>`).join("");
+$("rt").href=R(d.r);
+$("url").textContent="tohoku.trip/"+d.tag.toLowerCase().replace(" ","");
+$("body").innerHTML=`<div class="hero"><h2>${d.pg}</h2><p>點「地圖」開啟 Google 地圖，點「特色」看小提醒</p></div>`+d.sp.map((s,k)=>`<div class="cd" id="c${k}"><div class="th">${s[1]}</div><div class="cb"><h3>${s[0]}</h3><p>${s[2]}</p><div class="tip">${s[3]}</div><a class="btn b1" href="${M(s[4])}" target="_blank" rel="noopener">地圖</a><button class="btn b2" data-t="${k}">特色</button></div></div>`).join("");
+$("body").scrollTop=0;
+$("nav").innerHTML=D.map((x,k)=>`<button class="${k==i?"on":""}" data-i="${k}">${x.n}</button>`).join("");}
+document.addEventListener("click",e=>{
+const b=e.target.closest("[data-i]");if(b){show(+b.dataset.i);return}
+const t=e.target.closest("[data-t]");if(t){t.closest(".cd").classList.toggle("op");return}
+const l=e.target.closest("[data-d]");if(l){show(+l.dataset.d);return}
+const s=e.target.closest("[data-s]");if(s){const c=$("c"+s.dataset.s);if(c){$("body").scrollTo({top:c.offsetTop-8});c.classList.add("op","fl");setTimeout(()=>c.classList.remove("fl"),1400)}}});
+show(0);
+</script>
+</body>
+</html>
